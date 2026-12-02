@@ -1,0 +1,254 @@
+[
+  {
+    "name": "PostHog Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://posthog.com/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:posthog",
+      "homepage": "https://posthog.com/blog",
+      "pilot": true,
+      "description": "开源 SaaS 团队复盘产品、组织、增长与运营选择。",
+      "material": "文章正文或摘要",
+      "category": "创始人与经营复盘"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "GetLatka Interviews",
+    "kind": "web_list",
+    "config": {
+      "url": "https://getlatka.com/podcast",
+      "itemSelector": "main article",
+      "linkSelector": "h2 a[href*=\"/interviews/\"]",
+      "titleSelector": "h2",
+      "publishedAtSelector": "time.whitespace-nowrap",
+      "detail": {
+        "maxFetches": 6,
+        "summarySelector": "meta[name=description]"
+      },
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      },
+      "publishedAtUtcOffset": "+00:00"
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:getlatka",
+      "homepage": "https://getlatka.com/podcast",
+      "pilot": true,
+      "description": "创始人访谈中的客户、收入和转型线索，收入数字多为自报。",
+      "material": "访谈标题、日期与链接",
+      "category": "创始人与经营复盘",
+      "sampleUrl": "https://getlatka.com/companies/papermark.com/interviews/papermark-marc-seitz-2026"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Lenny's Newsletter / Podcast",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.lennysnewsletter.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:lenny",
+      "homepage": "https://www.lennysnewsletter.com/",
+      "pilot": true,
+      "description": "产品负责人和创始人聊产品、增长、用人与组织。",
+      "material": "通讯正文或预览、节目简介",
+      "category": "创始人与经营复盘"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "RevenueCat Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.revenuecat.com/blog/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:revenuecat",
+      "homepage": "https://www.revenuecat.com/blog",
+      "pilot": true,
+      "description": "订阅产品的定价、留存、变现实验和具名案例。",
+      "material": "文章正文或摘要",
+      "category": "定价与经营分析"
+    },
+    "intervalMinutes": 180,
+    "enabled": false
+  },
+  {
+    "name": "Bessemer Atlas",
+    "kind": "json_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "url": "https://www.bvp.com/atlas",
+      "mode": "html_json_key",
+      "jsonKey": "posts",
+      "itemsPath": "posts",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "subtitle"
+      ],
+      "publishedAtPath": "publishedAt",
+      "urlTemplate": "https://www.bvp.com{raw:path}",
+      "externalIdPath": "slug",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      },
+      "allowUrlPrefixes": [
+        "https://www.bvp.com/atlas/"
+      ]
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:bessemer",
+      "homepage": "https://www.bvp.com/atlas",
+      "pilot": true,
+      "description": "投资机构的市场研究、经营基准与公司案例。",
+      "material": "标题、摘要与原文链接",
+      "category": "定价与经营分析"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "First Round Review",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://review.firstround.com/articles/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:firstround",
+      "homepage": "https://review.firstround.com/",
+      "pilot": false,
+      "description": "创业团队和一线经营者谈建团队、产品和销售的做法。",
+      "material": "文章正文或摘要",
+      "category": "创始人与经营复盘"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Plausible Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://plausible.io/blog/feed.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:plausible",
+      "homepage": "https://plausible.io/blog",
+      "pilot": false,
+      "description": "独立分析软件的产品、渠道和维护取舍。",
+      "material": "文章正文或摘要",
+      "category": "公司与产品动态"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Failory Archive",
+    "kind": "web_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "url": "https://www.failory.com/archive",
+      "itemSelector": "a[href^=\"https://newsletter.failory.com/p/\"]",
+      "titleSelector": "div:first-child > span:first-child",
+      "publishedAtSelector": "div:last-child > span",
+      "publishedAtUtcOffset": "+00:00",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:failory",
+      "homepage": "https://www.failory.com/archive",
+      "pilot": false,
+      "description": "失败、转型与退出等创业案例，按列表发现原文。",
+      "material": "文章标题、日期与链接",
+      "category": "创始人与经营复盘"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "TechCrunch Startups",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://techcrunch.com/category/startups/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:techcrunch",
+      "homepage": "https://techcrunch.com/category/startups/",
+      "pilot": false,
+      "description": "创业公司融资、交易、产品和组织变化的背景报道。",
+      "material": "新闻标题、摘要与原文链接",
+      "category": "商业新闻"
+    },
+    "intervalMinutes": 60,
+    "enabled": false
+  },
+  {
+    "name": "SaaStrAI",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.saastr.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:saastr",
+      "homepage": "https://www.saastr.com/",
+      "pilot": false,
+      "description": "企业软件的增长、定价、销售和客户经营。",
+      "material": "文章正文或摘要",
+      "category": "定价与经营分析"
+    },
+    "intervalMinutes": 60,
+    "enabled": false
+  }
+]

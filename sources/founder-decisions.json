@@ -1,0 +1,974 @@
+[
+  {
+    "name": "张小珺 Jùn｜商业访谈录",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:june",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "中国及海外科技创始人长谈，观察资源约束、管理方式和产品路线。",
+      "category": "中文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/6af5debf14d01a26f8a900ac"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "晚点聊 LateTalk",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.fireside.fm/latetalk/rss",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:late",
+      "homepage": "https://podcast.latepost.com/",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "中国互联网与 AI 创业者、产品负责人访谈",
+      "category": "中文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://podcast.latepost.com/187"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "42章经",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:42",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "曲凯采访创业者和投资人，追问如何验证市场、组织和商业路径。",
+      "category": "中文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/6af6678d14d01a26f8a916f6"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "十字路口 Crossing",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:crossing",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "AI 与互联网创业者谈产品取舍、转型和退出。",
+      "category": "中文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/67a380fa247d51713cceb135"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "How I Built This with Guy Raz",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/VMP2035168248",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:hibt",
+      "homepage": "https://podcasts.apple.com/us/podcast/how-i-built-this-with-guy-raz/id1150510297",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "创始人讲创业、转型与险境",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7917788157.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Masters of Scale",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://rss.art19.com/masters-of-scale",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:masters",
+      "homepage": "https://mastersofscale.com/",
+      "evidenceRole": "first_person",
+      "description": "规模化、组织与创始人取舍",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://mastersofscale.com/brian-chesky/"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "The SaaS Podcast · SaaS Club",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.transistor.fm/the-saas-podcast-real-lessons-on-growing-profitable-saas",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:saas-club",
+      "homepage": "https://saasclub.io/saas-podcast/",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "创始人复盘早期客户、定价、转型与失败",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://saasclub.io/podcast/escaping-consulting-trap-saas-pivot-ibby-syed-cotera-463/"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "The Upstarts Podcast",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/upstarts",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:upstarts",
+      "homepage": "https://podcasts.apple.com/us/podcast/the-upstarts-podcast/id1875709419",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "直接访谈创业公司创始人，配报道线索",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NOTDI6467834936.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "David Senra",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/david-senra",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:david-senra",
+      "homepage": "https://podcasts.apple.com/us/podcast/david-senra/id1836497887",
+      "evidenceRole": "first_person",
+      "description": "经营者本人长访谈与具体做法",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.davidsenra.com/episode/vlad-tenev"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Invest Like the Best",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/CLS2859450455",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:ildb",
+      "homepage": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909",
+      "evidenceRole": "first_person",
+      "description": "创始人和投资人的经营选择长访谈",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.joincolossus.com/episode/ek-enabling-creators-everywhere/?tab=transcript"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Cheeky Pint",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.transistor.fm/cheeky-pint-with-john-collison",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:cheeky",
+      "homepage": "https://podcasts.apple.com/us/podcast/cheeky-pint/id1821055332",
+      "evidenceRole": "first_person",
+      "description": "Stripe 联合创始人 John Collison 对谈经营者，兼顾金融、产品和团队。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://share.transistor.fm/s/dd3ec675"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "No Priors",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/nopriors",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:substrate",
+      "homepage": "https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688",
+      "evidenceRole": "first_person",
+      "description": "AI 创始人谈模型供给、产品路线与商业模式",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://traffic.megaphone.fm/PDP1158596730.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Decoder with Nilay Patel",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/recodedecode",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:decoder",
+      "homepage": "https://podcasts.apple.com/us/podcast/decoder-with-nilay-patel/id1011668648",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "主持人经常追问 CEO 的组织结构与决策方法，发布方为 The Verge。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8766353378.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Mixergy",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://mixergy.com/?feed=mixergy_feed&rss_source=itunes&",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:mixergy",
+      "homepage": "https://podcasts.apple.com/us/podcast/startup-stories-mixergy/id348690336",
+      "evidenceRole": "first_person",
+      "description": "创业者回溯重大取舍，含失败和退出",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://mixergy.com/interviews/570k-year-in-a-month-one-guy-claude-runs-a-30-client-agency/"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Shopify Masters",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.simplecast.com/_Mc9bpsL",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:shopify-masters",
+      "homepage": "https://podcasts.apple.com/us/podcast/shopify-masters/id900763980",
+      "evidenceRole": "first_person",
+      "description": "商家创始人自述从选品到渠道扩张",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://shopify-masters.simplecast.com/episodes/from-complaints-to-comeback-how-ruggable-rewrote-its-own-story-JnpD4i_w"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Built to Sell Radio",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://rss.libsyn.com/shows/66633/destinations/269159.xml",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:build-sell",
+      "homepage": "https://podcasts.apple.com/us/podcast/built-to-sell-radio/id1018988393",
+      "evidenceRole": "first_person",
+      "pilot": true,
+      "description": "退出、并购谈判和创始人复盘失败交易",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://builttosell.libsyn.com/ep-572-selling-freshly-to-nestle-for-15b-and-keeping-100m"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Stanford eCorner · Entrepreneurial Thought Leaders",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://rss.art19.com/entrepreneurial-thought-leaders",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:stanford",
+      "homepage": "https://ecorner.stanford.edu/podcasts/",
+      "evidenceRole": "first_person",
+      "description": "创始人演讲与问答，部分官方存档有逐字稿。筛出讲实际行动的段落。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://ecorner.stanford.edu/wp-content/uploads/sites/2/2009/04/2227.pdf"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Startup to Last",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.transistor.fm/startup-to-last",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:sbc",
+      "homepage": "https://podcasts.apple.com/us/podcast/startup-to-last/id1473738973",
+      "evidenceRole": "first_person",
+      "description": "小团队软件经营取舍和创始人对照讨论",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://share.transistor.fm/s/6756ae0b"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "My First Million",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/HS2300184645",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:mfm",
+      "homepage": "https://podcasts.apple.com/us/podcast/my-first-million/id1469759170",
+      "evidenceRole": "first_person",
+      "description": "创业想法和经营者访谈混合，优先采有实际行动及结果的集数。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://pdst.fm/e/traffic.megaphone.fm/HS3709355931.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Taste Radio",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://rss.libsyn.com/shows/131310/destinations/799674.xml",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:food",
+      "homepage": "https://podcasts.apple.com/us/podcast/taste-radio/id1109466665",
+      "evidenceRole": "first_person",
+      "description": "消费品创业者谈渠道、品牌、库存和资金",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://tasteradio.libsyn.com/how-a-lifestyle-first-strategy-puts-gratzi-in-a-category-of-its-own"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Beyond The Prompt",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.simplecast.com/CIt_otUg",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:every",
+      "homepage": "https://podcasts.apple.com/us/podcast/beyond-the-prompt-how-to-use-ai-in-your-company/id1721313249",
+      "evidenceRole": "first_person",
+      "description": "主持人 Jeremy Utley 和 Henrik Werdelin 询问组织如何把 AI 用进工作，优先听具名公司复盘。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://podcast.beyondtheprompt.ai/episodes/what-happens-when-the-jobs-stay-but-the-work-changes-refounding-zapier-with-ceo-wade-foster-fP3esUhF"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "The Modern Retail Podcast",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/DIGI7307234532",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:modern-retail",
+      "homepage": "https://podcasts.apple.com/us/podcast/the-modern-retail-podcast/id1290400188",
+      "evidenceRole": "first_person",
+      "description": "电商品牌创始人谈渠道、复购、库存与扩张",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.modernretail.co/operations/why-depop-is-putting-music-at-the-center-of-its-marketing-collaborating-with-zara-larsson-and-olivia-rodrigo/"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "20VC",
+    "kind": "web_list",
+    "config": {
+      "url": "https://www.thetwentyminutevc.com/",
+      "itemSelector": "[data-framer-name=\"Desktop\"]:has(h3):has([data-framer-name=\"Date\"])",
+      "linkSelector": "a[href^=\"./\"]",
+      "titleSelector": "h3",
+      "publishedAtSelector": "[data-framer-name=\"Date\"]",
+      "publishedAtUtcOffset": "+00:00",
+      "allowUrlPrefixes": [
+        "https://www.thetwentyminutevc.com/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:20vc",
+      "homepage": "https://www.thetwentyminutevc.com/",
+      "evidenceRole": "first_person",
+      "description": "创始人、经营者谈定价、资本与商业化。采官网节目列表。",
+      "category": "英文创始人与经营者访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.thetwentyminutevc.com/arthur-mensch-2"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Pieter Levels",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://levels.io/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:levels",
+      "homepage": "https://levels.io/",
+      "evidenceRole": "first_person",
+      "description": "独立创业者写自己的定价、分发和项目组合，统计数据标作自报。",
+      "category": "创始人自己写的文章",
+      "material": "作者文章正文或摘要",
+      "sampleUrl": "https://levels.io/nomads-com-free-after-a-decade"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Jason Fried",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://world.hey.com/jason/feed.atom",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:jason",
+      "homepage": "https://world.hey.com/jason/",
+      "evidenceRole": "first_person",
+      "description": "37signals 联合创始人自述产品、管理和经营习惯，更新较慢。",
+      "category": "创始人自己写的文章",
+      "material": "作者文章正文或摘要",
+      "sampleUrl": "https://world.hey.com/jason/5300-in-100s-the-verdict-74c41080"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "乱翻书",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:bookflip",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
+      "evidenceRole": "mixed",
+      "description": "中文互联网从业者对行业、业务和平台决策的解释。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/6ab4b804e742e36efcbab131"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "硅谷101",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.fireside.fm/sv101/rss",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:silicon",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
+      "evidenceRole": "mixed",
+      "description": "科技产业解释、创始人或从业者访谈",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://sv101.fireside.fm/272"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "What's Next｜科技早知道",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/5e74b52c418a84a046ecaceb",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:nexttech",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/5e74b52c418a84a046ecaceb",
+      "evidenceRole": "mixed",
+      "description": "中外科技公司、创始人及操盘者访谈，兼有趋势节目。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/6af1994b5b7c4709bfe3730a"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "商业就是这样",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:bizthis",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
+      "evidenceRole": "mixed",
+      "description": "编辑解释品牌、消费和公司动作，沿节目来源回查同期记录。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/6afd7295a4a79edf137b38a2"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "疯投圈",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://crazy.capital/feed",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:crazyvc",
+      "homepage": "https://crazy.capital/",
+      "evidenceRole": "mixed",
+      "description": "投资人口径与商业模型，筛带证据的讨论",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://crazy.capital/150"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Business Breakdowns",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/breakdowns",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:bb",
+      "homepage": "https://podcasts.apple.com/us/podcast/business-breakdowns/id1559120677",
+      "evidenceRole": "mixed",
+      "description": "第三方拆经营模型和财务表现，适合补结果及外界解释。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://colossus.com/episode/sticky-saas/"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "The Knowledge Project",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/FSMI7575968096",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:tkp",
+      "homepage": "https://podcasts.apple.com/us/podcast/the-knowledge-project/id990149481",
+      "evidenceRole": "mixed",
+      "description": "跨领域，挑做过该决定的企业经营者及见证者。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://pdst.fm/e/traffic.megaphone.fm/FSMI7044123834.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Founders",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/DSLLC6297708582",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 3
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:founders",
+      "homepage": "https://podcasts.apple.com/us/podcast/founders/id1141877104",
+      "evidenceRole": "mixed",
+      "description": "David Senra 基于传记解读，找到故事后回引传记、档案或当事人原话。",
+      "category": "行业解释与外部视角",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://traffic.megaphone.fm/DSLLC2370821068.mp3"
+    },
+    "intervalMinutes": 1440,
+    "enabled": false
+  },
+  {
+    "name": "Crucible Moments · Sequoia Capital",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.megaphone.fm/VMP5587961509",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 60
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:crucible",
+      "homepage": "https://sequoiacap.com/series/crucible-moments",
+      "evidenceRole": "mixed",
+      "archive": true,
+      "description": "围绕一个关键决策重建背景，含创始人、同事及投资方口述。",
+      "category": "历史个案档案",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://sequoiacap.com/podcast/crucible-moments-doordash"
+    },
+    "intervalMinutes": 10080,
+    "enabled": false
+  },
+  {
+    "name": "The Logan Bartlett Show",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://rss2.flightcast.com/jlx9l0yn04wt3r710o051jtm.xml",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 60
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:logan",
+      "homepage": "https://www.youtube.com/channel/UCugS0jD5IAdoqzjaNYzns7w",
+      "evidenceRole": "mixed",
+      "archive": true,
+      "description": "软件独角兽创始人复盘 GTM、经营与组织选择",
+      "category": "历史个案档案",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://episode.flightcast.com/01K4XPX9XHJADD4VNYND087MTM.mp3"
+    },
+    "intervalMinutes": 10080,
+    "enabled": false
+  },
+  {
+    "name": "Indie Hackers Podcast",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.transistor.fm/the-indie-hackers-podcast",
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 60
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:indie",
+      "homepage": "https://podcasts.apple.com/us/podcast/indie-hackers/id1206165808",
+      "evidenceRole": "mixed",
+      "archive": true,
+      "description": "独立开发者的获客、定价和收入自述",
+      "category": "历史个案档案",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://share.transistor.fm/s/f614549b"
+    },
+    "intervalMinutes": 10080,
+    "enabled": false
+  },
+  {
+    "name": "OnBoard!",
+    "kind": "json_list",
+    "config": {
+      "url": "https://www.xiaoyuzhoufm.com/podcast/61cbaac48bb4cd867fcabe22",
+      "mode": "html_json_key",
+      "jsonKey": "episodes",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "description",
+        "shownotes"
+      ],
+      "publishedAtPath": "pubDate",
+      "urlTemplate": "https://www.xiaoyuzhoufm.com/episode/{eid}",
+      "allowUrlPrefixes": [
+        "https://www.xiaoyuzhoufm.com/episode/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 12,
+        "initialBackfillMonths": 60
+      }
+    },
+    "meta": {
+      "sourceKey": "founder-decisions:onboard",
+      "homepage": "https://www.xiaoyuzhoufm.com/podcast/61cbaac48bb4cd867fcabe22",
+      "evidenceRole": "mixed",
+      "archive": true,
+      "description": "企业服务、增长和组织经验档案。这次先遇到 429，重试后读到 15 集。",
+      "category": "历史个案档案",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.xiaoyuzhoufm.com/episode/686ea9ee60f8f77d40b7975b"
+    },
+    "intervalMinutes": 10080,
+    "enabled": false
+  }
+]

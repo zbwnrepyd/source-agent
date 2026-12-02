@@ -1,0 +1,481 @@
+{
+  "checkedOn": "2026-11-19",
+  "timezone": "Asia/Shanghai",
+  "method": "使用本项目createCollector().preview()真实请求公开入口；sourceInputSchema与unsupportedConfig校验最终配置。报告样本日期来自官方公开页面或列表元数据，未独立审计文章中的全部商业事实。",
+  "scope": {
+    "sourceOrItemDatabaseWrites": false,
+    "paidProviderCalls": false,
+    "sourcesEnabled": false,
+    "acceptedSources": 10,
+    "pilotSources": 5
+  },
+  "definitions": {
+    "candidateCount": "preview返回的列表候选数；未经首次回填时间窗、入库、商业价值筛选或跨源决策去重，不是有效案例数。",
+    "last48HoursCount": "以各条checkedAt为基准，按来源给出的publishedAt计算；日级时间仅作排序归一化，不表示精确发布时刻。",
+    "last30DaysCount": "当前入口可见候选的近30天数量；受feed容量和覆盖范围限制，不是全站完整发文量。",
+    "bodyPresentCount": "preview.body非空数量；不保证完整正文、付费内容或逐字稿。",
+    "reportedSamplePresentInPreview": "仅核对样本URL是否在本次预览内；false可能是栏目差异、保留条数或入口覆盖不足，不自动说明文章不存在。",
+    "calendarDayNormalization": "GetLatka与Failory列表仅有日期；+00:00用于排序，不是对真实发布时区的断言。当前preview/条目契约未单独输出publicationTime，需结合本记录解释。",
+    "initialBackfill": "所有配置设置initialBackfillLimit=10、initialBackfillMonths=1（实现为30天）；已知更早日期会被排除，缺失日期仍可能保留。只限制首次导入，不是持续30天滑动过滤。"
+  },
+  "sources": [
+    {
+      "sourceKey": "commercial-decisions:posthog",
+      "name": "PostHog Blog",
+      "checkedAt": "2026-11-19T04:26:50.213Z",
+      "previewStatus": "passed",
+      "durationMs": 1737,
+      "endpoint": "https://posthog.com/rss.xml",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 264,
+      "datedCount": 264,
+      "bodyPresentCount": 264,
+      "summaryPresentCount": 264,
+      "newestPublishedAt": "2026-11-17T00:00:00.000Z",
+      "last48HoursCount": 0,
+      "last7DaysCount": 1,
+      "last30DaysCount": 11,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://posthog.com/blog/support-workflows",
+      "reportedSamplePresentInPreview": false,
+      "samples": [
+        {
+          "title": "We accidentally launched our new UI",
+          "url": "https://posthog.com/blog/accidentally-launched-new-ui",
+          "publishedAt": "2026-11-17T00:00:00.000Z",
+          "bodyChars": 7052,
+          "summaryChars": 149
+        }
+      ],
+      "reportedSample": {
+        "url": "https://posthog.com/blog/support-workflows",
+        "publishedOn": "2026-11-18",
+        "dateEvidence": "博客列表标注Nov 18；年份沿用本轮报告日期，未从样本页面得到机器可读完整日期。",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "本次RSS最新日期为11月17日，主页11月18日的support-workflows未在其中；不能把RSS视作完整博客镜像。",
+        "公司自述含产品推广，经营效果仍需逐项核实。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:getlatka",
+      "name": "GetLatka Interviews",
+      "checkedAt": "2026-11-19T04:26:50.222Z",
+      "previewStatus": "passed",
+      "durationMs": 713,
+      "endpoint": "https://getlatka.com/podcast",
+      "kind": "web_list",
+      "warnings": [],
+      "candidateCount": 24,
+      "datedCount": 24,
+      "bodyPresentCount": 0,
+      "summaryPresentCount": 0,
+      "newestPublishedAt": "2026-11-17T00:00:00.000Z",
+      "last48HoursCount": 0,
+      "last7DaysCount": 1,
+      "last30DaysCount": 4,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://getlatka.com/companies/papermark.com/interviews/papermark-marc-seitz-2026",
+      "reportedSamplePresentInPreview": true,
+      "samples": [
+        {
+          "title": "This AI Startup Hit $50M Revenue Replacing Call Centers",
+          "url": "https://getlatka.com/companies/parloa/interviews/parloa-malte-kosub-2026",
+          "publishedAt": "2026-11-17T00:00:00.000Z",
+          "bodyChars": 0,
+          "summaryChars": 0
+        }
+      ],
+      "reportedSample": {
+        "url": "https://getlatka.com/companies/papermark.com/interviews/papermark-marc-seitz-2026",
+        "publishedAt": "2026-11-10T21:41:07.963Z",
+        "dateEvidence": "原文JSON-LD datePublished",
+        "interviewOccurredOn": "2026-07-07",
+        "interviewEvidence": "官方采访列表卡片的Interviewed日期",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "预览只有标题、链接和日级发布日期，未取得正文或音视频逐字稿。",
+        "Papermark页面于11月10日发布，采访标注7月7日；两者均不自动等于决策发生日期。",
+        "数值多来自受访者或站点整理，不等于独立审计。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:lenny",
+      "name": "Lenny's Newsletter / Podcast",
+      "checkedAt": "2026-11-19T04:26:50.222Z",
+      "previewStatus": "passed",
+      "durationMs": 5546,
+      "endpoint": "https://www.lennysnewsletter.com/feed",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 20,
+      "datedCount": 20,
+      "bodyPresentCount": 18,
+      "summaryPresentCount": 20,
+      "newestPublishedAt": "2026-11-17T18:02:02.000Z",
+      "last48HoursCount": 1,
+      "last7DaysCount": 5,
+      "last30DaysCount": 20,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month",
+      "reportedSamplePresentInPreview": false,
+      "samples": [
+        {
+          "title": "35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander, and Ploy 💥",
+          "url": "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
+          "publishedAt": "2026-11-17T18:02:02.000Z",
+          "bodyChars": 10422,
+          "summaryChars": 69
+        }
+      ],
+      "reportedSample": {
+        "url": "https://www.lennysnewsletter.com/p/i-spent-20000-on-devin-in-a-month",
+        "publishedAt": "2026-08-24T12:04:02.794Z",
+        "dateEvidence": "原文time dateTime",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "feed保留20条并混合访谈、工具促销和其他栏目；历史Devin样本已不在本次feed。",
+        "有正文不代表付费全文或音视频逐字稿已取得。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:revenuecat",
+      "name": "RevenueCat Blog",
+      "checkedAt": "2026-11-19T04:26:50.936Z",
+      "previewStatus": "passed",
+      "durationMs": 1381,
+      "endpoint": "https://www.revenuecat.com/blog/rss.xml",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 50,
+      "datedCount": 50,
+      "bodyPresentCount": 50,
+      "summaryPresentCount": 50,
+      "newestPublishedAt": "2026-11-18T14:10:51.000Z",
+      "last48HoursCount": 3,
+      "last7DaysCount": 5,
+      "last30DaysCount": 21,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://www.revenuecat.com/blog/growth/not-enough-usage-churn",
+      "reportedSamplePresentInPreview": true,
+      "samples": [
+        {
+          "title": "How to run a Black Friday sale for your app",
+          "url": "https://www.revenuecat.com/blog/engineering/run-a-black-friday-sale-for-your-app",
+          "publishedAt": "2026-11-18T14:10:51.000Z",
+          "bodyChars": 14367,
+          "summaryChars": 73
+        }
+      ],
+      "reportedSample": {
+        "url": "https://www.revenuecat.com/blog/growth/not-enough-usage-churn",
+        "publishedAt": "2026-09-22T12:03:00.000Z",
+        "dateEvidence": "原文time dateTime与JSON-LD datePublished",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "包含工程教程、推广、匿名案例；需要筛选具名公司的实际选择。",
+        "供应商自营文章应保留利益关系背景。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:bessemer",
+      "name": "Bessemer Atlas",
+      "checkedAt": "2026-11-19T04:26:51.950Z",
+      "previewStatus": "passed",
+      "durationMs": 2188,
+      "endpoint": "https://www.bvp.com/atlas",
+      "kind": "json_list",
+      "warnings": [],
+      "candidateCount": 340,
+      "datedCount": 339,
+      "bodyPresentCount": 0,
+      "summaryPresentCount": 293,
+      "newestPublishedAt": "2026-11-12T02:31:00.000Z",
+      "last48HoursCount": 0,
+      "last7DaysCount": 0,
+      "last30DaysCount": 1,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://www.bvp.com/atlas/durable-monetization-how-four-ai-founders-solved-the-pricing-puzzle",
+      "reportedSamplePresentInPreview": true,
+      "samples": [
+        {
+          "title": "The AI 100: benchmarks for the third supercycle",
+          "url": "https://www.bvp.com/atlas/the-ai-100-benchmarks-for-the-third-supercycle",
+          "publishedAt": "2026-11-12T02:31:00.000Z",
+          "bodyChars": 0,
+          "summaryChars": 195
+        }
+      ],
+      "reportedSample": {
+        "url": "https://www.bvp.com/atlas/durable-monetization-how-four-ai-founders-solved-the-pricing-puzzle",
+        "publishedAt": "2026-07-30T17:38:00.000Z",
+        "dateEvidence": "原文内嵌publishedAt",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "仅保留/atlas/，已排除原始posts中/news/路径；340条中1条没有可解析日期。",
+        "预览只有列表标题、摘要和链接，没有文章正文；近30天仅见1条。",
+        "HTML内嵌posts结构可能随站点改版变化。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:firstround",
+      "name": "First Round Review",
+      "checkedAt": "2026-11-19T04:26:52.317Z",
+      "previewStatus": "passed",
+      "durationMs": 6533,
+      "endpoint": "https://review.firstround.com/articles/rss/",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 15,
+      "datedCount": 15,
+      "bodyPresentCount": 15,
+      "summaryPresentCount": 15,
+      "newestPublishedAt": "2026-10-14T14:57:06.000Z",
+      "last48HoursCount": 0,
+      "last7DaysCount": 0,
+      "last30DaysCount": 0,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://review.firstround.com/how-supabase-became-the-essential-infrastructure-for-the-ai-era-paul-copplestone-co-founder-ceo/",
+      "reportedSamplePresentInPreview": true,
+      "samples": [
+        {
+          "title": "Permission to Think For Yourself: Inside the Thiel Fellowship’s Early Years",
+          "url": "https://review.firstround.com/inside-thiel-fellowship/",
+          "publishedAt": "2026-10-14T14:57:06.000Z",
+          "bodyChars": 43583,
+          "summaryChars": 293
+        }
+      ],
+      "reportedSample": {
+        "url": "https://review.firstround.com/how-supabase-became-the-essential-infrastructure-for-the-ai-era-paul-copplestone-co-founder-ceo/",
+        "publishedAt": "2026-06-25T11:00:00.000Z",
+        "dateEvidence": "原文article:published_time与JSON-LD",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "首页alternate链接指向glossary/rss/，本配置使用实际文章articles/rss/。",
+        "本次文章feed最新为10月14日，近30天未见更新；不据此推断全站或播客停更。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:plausible",
+      "name": "Plausible Blog",
+      "checkedAt": "2026-11-19T04:26:54.138Z",
+      "previewStatus": "passed",
+      "durationMs": 1913,
+      "endpoint": "https://plausible.io/blog/feed.xml",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 10,
+      "datedCount": 10,
+      "bodyPresentCount": 10,
+      "summaryPresentCount": 10,
+      "newestPublishedAt": "2026-11-18T01:00:00.000Z",
+      "last48HoursCount": 1,
+      "last7DaysCount": 1,
+      "last30DaysCount": 3,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://plausible.io/when-not-to-use-plausible",
+      "reportedSamplePresentInPreview": false,
+      "samples": [
+        {
+          "title": "Google Analytics lacks many features to be a true Plausible replacement",
+          "url": "https://plausible.io/blog/google-analytics-lacks-plausible-features",
+          "publishedAt": "2026-11-18T01:00:00.000Z",
+          "bodyChars": 8545,
+          "summaryChars": 64
+        }
+      ],
+      "reportedSample": {
+        "url": "https://plausible.io/when-not-to-use-plausible",
+        "publishedAt": "2026-11-18T12:15:34+00:00",
+        "dateEvidence": "原文article:published_time与JSON-LD",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "报告样本when-not-to-use-plausible位于/blog之外，未出现在博客feed。",
+        "博客当前包含竞品SEO和教程，不能默认全部为经营复盘。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:failory",
+      "name": "Failory Archive",
+      "checkedAt": "2026-11-19T04:26:55.769Z",
+      "previewStatus": "passed",
+      "durationMs": 394,
+      "endpoint": "https://www.failory.com/archive",
+      "kind": "web_list",
+      "warnings": [],
+      "candidateCount": 198,
+      "datedCount": 198,
+      "bodyPresentCount": 0,
+      "summaryPresentCount": 0,
+      "newestPublishedAt": "2026-11-12T00:00:00.000Z",
+      "last48HoursCount": 0,
+      "last7DaysCount": 0,
+      "last30DaysCount": 4,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://newsletter.failory.com/p/send-pics",
+      "reportedSamplePresentInPreview": true,
+      "samples": [
+        {
+          "title": "The $200 Sales Pitch",
+          "url": "https://newsletter.failory.com/p/the-200-sales-pitch",
+          "publishedAt": "2026-11-12T00:00:00.000Z",
+          "bodyChars": 0,
+          "summaryChars": 0
+        }
+      ],
+      "reportedSample": {
+        "url": "https://newsletter.failory.com/p/send-pics",
+        "publishedOn": "2026-07-09",
+        "dateEvidence": "官方archive列表条目；原文403",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "archive可读，newsletter域名本轮返回403；只验证了列表，未取得样本正文。",
+        "样本Send Pics的7月9日日期由archive条目提供，不是正文核验。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:techcrunch",
+      "name": "TechCrunch Startups",
+      "checkedAt": "2026-11-19T04:26:56.051Z",
+      "previewStatus": "passed",
+      "durationMs": 1345,
+      "endpoint": "https://techcrunch.com/category/startups/feed/",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 20,
+      "datedCount": 20,
+      "bodyPresentCount": 0,
+      "summaryPresentCount": 20,
+      "newestPublishedAt": "2026-11-18T19:29:41.000Z",
+      "last48HoursCount": 7,
+      "last7DaysCount": 18,
+      "last30DaysCount": 20,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://techcrunch.com/2026/06/05/as-vc-backed-e-bike-startups-went-bankrupt-bootstrapped-lectric-grew/",
+      "reportedSamplePresentInPreview": false,
+      "samples": [
+        {
+          "title": "Spend management platform Payhawk announces $280M raise, 2B valuation",
+          "url": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/",
+          "publishedAt": "2026-11-18T19:29:41.000Z",
+          "bodyChars": 0,
+          "summaryChars": 151
+        }
+      ],
+      "reportedSample": {
+        "url": "https://techcrunch.com/2026/06/05/as-vc-backed-e-bike-startups-went-bankrupt-bootstrapped-lectric-grew/",
+        "publishedAt": "2026-06-05T17:38:06+00:00",
+        "dateEvidence": "原文article:published_time与正文time",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "仅摘要，无RSS正文；默认Node请求曾403，但项目guardedFetch和preview均成功。",
+        "报告Lectric样本属于Transportation，不是Startups分类。",
+        "融资报道较多，不能把融资金额直接当作经营结果。"
+      ]
+    },
+    {
+      "sourceKey": "commercial-decisions:saastr",
+      "name": "SaaStrAI",
+      "checkedAt": "2026-11-19T04:26:56.163Z",
+      "previewStatus": "passed",
+      "durationMs": 987,
+      "endpoint": "https://www.saastr.com/feed/",
+      "kind": "rss",
+      "warnings": [],
+      "candidateCount": 10,
+      "datedCount": 10,
+      "bodyPresentCount": 10,
+      "summaryPresentCount": 10,
+      "newestPublishedAt": "2026-11-18T18:00:58.000Z",
+      "last48HoursCount": 5,
+      "last7DaysCount": 6,
+      "last30DaysCount": 6,
+      "missingTitleOrUrlCount": 0,
+      "reportedSampleUrl": "https://www.saastr.com/saastr-ai-app-of-the-week-base44-one-founder-zero-funding-80-million-from-wix-in-6-months-now-at-200-million-arr/",
+      "reportedSamplePresentInPreview": false,
+      "samples": [
+        {
+          "title": "22 Reasons to Sponsor SaaStr AI 2027. 900+ Qualified Leads Is Just One of Them.",
+          "url": "https://www.saastr.com/22-reasons-to-sponsor-saastr-ai-2027-900-qualified-leads-is-just-one-of-them/",
+          "publishedAt": "2026-11-18T18:00:58.000Z",
+          "bodyChars": 6532,
+          "summaryChars": 340
+        }
+      ],
+      "reportedSample": {
+        "url": "https://www.saastr.com/saastr-ai-app-of-the-week-base44-one-founder-zero-funding-80-million-from-wix-in-6-months-now-at-200-million-arr/",
+        "publishedAt": "2026-11-07T12:00:44+00:00",
+        "dateEvidence": "原文article:published_time；modified_time早于published_time，未互换",
+        "decisionOccurredOn": null
+      },
+      "limitations": [
+        "feed当前只保留10条；若启用，建议按配置每60分钟轮询并检查遗漏。",
+        "混合活动推广、观点和二手汇编，关键收入数字须追溯原始资料。"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Sacra Research",
+      "checkedOn": "2026-11-19",
+      "reason": "未找到本项目可直接使用的公开列表入口，保留人工研究候选。",
+      "attempts": [
+        {
+          "url": "https://sacra.com/research",
+          "candidateCount": 0,
+          "warnings": [
+            "HTTP 404"
+          ]
+        },
+        {
+          "url": "https://sacra.com/explore/reports/",
+          "candidateCount": 0,
+          "warnings": [
+            "no items matched (html)"
+          ]
+        }
+      ],
+      "reportedSample": {
+        "url": "https://sacra.com/research/clay-crosses-150m-year/",
+        "publishedOn": "2026-06-30",
+        "dateEvidence": "官方原文time datetime",
+        "decisionOccurredOn": null
+      }
+    },
+    {
+      "name": "a16z Pricing & Packaging",
+      "checkedOn": "2026-11-19",
+      "reason": "静态专题适合方法参考；没有候选发布日期，报告所举8月新文也不在本次专题列表中，暂不作为日更信源。",
+      "attempts": [
+        {
+          "url": "https://a16z.com/pricing-packaging/",
+          "candidateCount": 18,
+          "datedCount": 0,
+          "warnings": [],
+          "config": {
+            "itemSelector": ".pp-box",
+            "linkSelector": "a.wrap",
+            "titleSelector": ".title"
+          }
+        }
+      ],
+      "reportedSample": {
+        "url": "https://a16z.com/you-are-not-a-model-dont-price-per-token/",
+        "publishedAt": "2026-08-27T13:55:41+00:00",
+        "dateEvidence": "官方原文article:published_time",
+        "decisionOccurredOn": null
+      }
+    }
+  ]
+}

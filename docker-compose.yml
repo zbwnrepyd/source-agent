@@ -1,0 +1,54 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: source_agent
+      POSTGRES_PASSWORD: source_agent
+      POSTGRES_DB: source_agent
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U source_agent -d source_agent"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  source-agent:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://source_agent:source_agent@postgres:5432/source_agent
+      API_HOST: 0.0.0.0
+      API_PORT: 3001
+      # 付费 provider 默认关；需要时填 key 并取消注释：
+      # JINA_API_KEY: ""
+      # SOCIALDATA_API_KEY: ""
+      # DAJIALA_API_KEY: ""
+      # 推送条目边界鉴权（留空=关闭）：
+      # INGEST_TOKEN: ""
+    ports:
+      - "127.0.0.1:3001:3001"
+    # 先应用迁移，再起服务。
+    command: sh -c "node scripts/migrate.ts && node src/server.ts"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/healthz').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+    depends_on:
+      source-agent:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5173:80"
+
+volumes:
+  pgdata:

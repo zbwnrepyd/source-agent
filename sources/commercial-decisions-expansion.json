@@ -1,0 +1,1714 @@
+[
+  {
+    "name": "The Pragmatic Engineer",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://newsletter.pragmaticengineer.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:pragmatic-engineer",
+      "category": "创始人访谈、经营复盘与增长",
+      "pilot": true,
+      "description": "工程组织重组、成本和技术采购",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "MKT1 Newsletter",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://newsletter.mkt1.co/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:mkt1",
+      "category": "创始人访谈、经营复盘与增长",
+      "pilot": true,
+      "description": "B2B 市场团队、预算与获客打法",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://newsletter.mkt1.co/p/b2b-creator-marketing"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Growth In Reverse",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://growthinreverse.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:growth-in-reverse",
+      "category": "创始人访谈、经营复盘与增长",
+      "pilot": true,
+      "description": "创作者获客、分发和变现拆解",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://growthinreverse.com/5-levers/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Creator Science",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://creatorscience.com/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:creator-science",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "付费社区、内容产品和创作者实验",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://creatorscience.com/how-do-you-decide-when-to-hire/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Startups For the Rest of Us",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.startupsfortherestofus.com/feed/podcast/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:startup-stories",
+      "category": "创始人访谈、经营复盘与增长",
+      "pilot": true,
+      "description": "自筹资金 SaaS 的转型与经营访谈",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.startupsfortherestofus.com/episodes/episode-859-when-to-double-down-and-when-to-change-your-mind"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Growth Memo",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.growth-memo.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:growth-memo",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "搜索分发、内容增长和流量实验",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.growth-memo.com/p/ai-search-meta-analysis-q4-2026"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "The Product Compass",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.productcompass.pm/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:product-compass",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "产品组织、AI 产品和实验执行",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.productcompass.pm/p/how-to-become-an-ai-product-manager"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Newcomer",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.newcomer.co/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:newcomer",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "创业公司和 VC 采访、组织与交易线索",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.newcomer.co/p/after-anthropic-euphoria-nvidia-amd"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Acquired",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://feeds.transistor.fm/acquired",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:acquired",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "公司发展史与关键战略取舍，音频为主",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://www.acquired.fm/episodes/seinfeld"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Stratechery",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://stratechery.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:stratechery",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "平台商业模式与产品策略分析",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Not Boring",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.notboring.co/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:not-boring",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "公司、产业与商业模式深度拆解",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.notboring.co/p/weekly-dose-of-optimism-220"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Farnam Street",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://fs.blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:farnam",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "管理与创始人判断案例",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://fs.blog/knowledge-project-podcast/bing-gordon/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "DHH · HEY World",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://world.hey.com/dhh/feed.atom",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:dhh",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "37signals 联合创始人自述云支出、组织和产品决策",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://world.hey.com/dhh/seven-years-from-china-a63b03cc"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Canny Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://canny.io/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:canny",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "自筹资金 SaaS 的增长和客户反馈",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://canny.io/blog/build-ai-feedback-capture-in-house/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Changelog Interviews",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://changelog.com/podcast/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:changelog",
+      "category": "创始人访谈、经营复盘与增长",
+      "description": "开源创始人、维护者与开发工具经营采访",
+      "contentKind": "program",
+      "material": "节目链接与简介",
+      "sampleUrl": "https://changelog.com/podcast/691"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "ChartMogul Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://chartmogul.com/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:chartmogul",
+      "category": "定价、经营指标与行业研究",
+      "pilot": true,
+      "description": "订阅企业的留存、增长和 ARR 基准",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://chartmogul.com/blog/plg-growth-lab-wrap/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Chargebee Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.chargebee.com/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:chargebee",
+      "category": "定价、经营指标与行业研究",
+      "pilot": true,
+      "description": "订阅增长、定价和营收运营",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.chargebee.com/blog/the-new-rules-of-pricing-ai-products/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Baremetrics Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://baremetrics.com/blog/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:baremetrics",
+      "category": "定价、经营指标与行业研究",
+      "description": "订阅留存、流失和定价基准",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://baremetrics.com/blog/baremetrics-mcp-playground-new-tools"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Greylock Perspectives",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://greylock.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:greylock",
+      "category": "定价、经营指标与行业研究",
+      "description": "创始人经验、招聘、产品及 GTM",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Madrona Insights",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.madrona.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:madrona",
+      "category": "定价、经营指标与行业研究",
+      "description": "AI 和企业软件投资研究、运营经验",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.madrona.com/land-innovation-unlocks-tech-innovation-our-investment-in-aarden/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Benedict Evans",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.ben-evans.com/benedictevans?format=rss",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:ben-evans",
+      "category": "定价、经营指标与行业研究",
+      "description": "平台、分发格局与科技行业结构",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Air Street Press",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://press.airstreet.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:air-street",
+      "category": "定价、经营指标与行业研究",
+      "description": "AI 创业及投资研究",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://press.airstreet.com/p/lato-labs-investment-ai-expert-research"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "SemiAnalysis",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://newsletter.semianalysis.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:semianalysis",
+      "category": "定价、经营指标与行业研究",
+      "description": "AI 算力、成本结构和供应链",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Interconnects",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.interconnects.ai/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:interconnects",
+      "category": "定价、经营指标与行业研究",
+      "description": "开源 AI、模型供应和工程经济性",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Platformonomics",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://platformonomics.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:platformonomics",
+      "category": "定价、经营指标与行业研究",
+      "description": "云服务的经营策略、成本与竞争",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://platformonomics.com/2026/11/platformonomics-tgif-146-november-13-2026/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Buffer Resources",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://buffer.com/resources/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:buffer",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "远程团队、透明运营、产品和用户增长",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://buffer.com/resources/twitter-analytics/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Webflow Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://webflow.com/blog/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:webflow",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "网站构建、企业客户与产品策略",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.webflow.com/blog/webflow-custom-code-api"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Intercom Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.intercom.com/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:intercom",
+      "category": "公司公告、客户案例与经营披露",
+      "pilot": true,
+      "description": "客服 AI 的定价、部署与客户使用指标",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.intercom.com/blog/fin-4-customer-agent-operator-and-major-upgrades-to-the-intercom-helpdesk"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Ahrefs Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://ahrefs.com/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:ahrefs",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "搜索分发、自然获客及原创流量数据",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://ahrefs.com/blog/barnacle-seo/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Semrush Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.semrush.com/blog/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:semrush",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "企业搜索策略、可见度研究和分发",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.semrush.com/blog/ecommerce-seo/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "HubSpot Investor Relations",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://ir.hubspot.com/rss/news-releases.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:hubspot-ir",
+      "category": "公司公告、客户案例与经营披露",
+      "pilot": true,
+      "description": "客单价、客户规模和战略变化",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://ir.hubspot.com/news-releases/news-release-details/hubspot-announces-leadership-transition-co-founder-brian"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Cloudflare Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://blog.cloudflare.com/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:cloudflare",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "基础设施定价、新业务和网络测量",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://blog.cloudflare.com/nginx2root/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Supabase Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://supabase.com/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:supabase",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "开源基础设施、托管服务和产品决策",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://supabase.com/blog/set-up-supabase-for-every-expo-environment-in-one-command"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Docker Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.docker.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:docker",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "开发工具商业化、平台决策和客户应用",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Automattic Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://automattic.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:automattic",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "开源产品、分发与组织公告",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://automattic.com/2026/11/09/meet-spacefast/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Fathom Analytics",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://usefathom.com/blog/feed.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:fathom-analytics",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "隐私分析工具的独立经营和维护取舍",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://usefathom.com/blog/how-we-secure-our-analytics-script/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Discourse Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://blog.discourse.org/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:discourse",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "开源社区产品和客户经营实践",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://blog.discourse.org/2026/11/are-we-all-going-bots-t-crazy/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Fly.io Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://fly.io/blog/feed.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:fly-io",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "独立基础设施运营、产品机制和成本",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://fly.io/blog/petsem/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Elastic Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://www.elastic.co/blog/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:elastic",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "搜索软件战略、许可及企业采用",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.elastic.co/blog/elastic-and-honeyhive"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "MongoDB Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.mongodb.com/blog/rss",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:mongodb",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "数据库产品和客户扩展",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.mongodb.com/company/blog/news/mongodb-leader-in-forrester-wave-translytical-data-platforms"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Grafana Labs Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://grafana.com/blog/index.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:grafana",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "开源基础设施产品、用量和运营",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Red Hat Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.redhat.com/en/rss/blog",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:redhat",
+      "category": "公司公告、客户案例与经营披露",
+      "description": "企业开源、采购与云转型",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.redhat.com/en/blog/red-hat-microsoft-ignite-2026-partnership-action"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "Stripe 新闻编辑室",
+    "kind": "web_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "url": "https://stripe.com/cn/newsroom",
+      "itemSelector": "article.NewsroomIndexPost:has(time)",
+      "linkSelector": ".NewsroomIndexPost__title a[href]",
+      "titleSelector": ".NewsroomIndexPost__title",
+      "publishedAtSelector": "time",
+      "allowUrlPrefixes": [
+        "https://stripe.com/cn/newsroom/news/",
+        "https://stripe.com/cn/newsroom/stories/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:stripe",
+      "category": "公司公告、客户案例与经营披露",
+      "pilot": true,
+      "description": "支付和订阅产品、商家案例与渠道合作",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://stripe.com/cn/newsroom/news/stripehsbc-power-tap-to-pay-for-uk-small-businesses"
+    },
+    "intervalMinutes": 720,
+    "enabled": false
+  },
+  {
+    "name": "OpenAI News",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://openai.com/news/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:openai",
+      "category": "AI 公司与平台动态",
+      "description": "产品、合作与商业客户公告",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Google DeepMind Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://deepmind.google/blog/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:deepmind",
+      "category": "AI 公司与平台动态",
+      "description": "模型能力、合作和应用部署",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "GitHub Blog · AI & ML",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://github.blog/ai-and-ml/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:github-ai",
+      "category": "AI 公司与平台动态",
+      "description": "开发者 AI 的订阅、功能分层和采用",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "AWS Machine Learning Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:aws-ml",
+      "category": "AI 公司与平台动态",
+      "description": "企业 AI 客户的选型和成本实践",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Runway News",
+    "kind": "json_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "url": "https://runway.com/news",
+      "mode": "html_json_key",
+      "jsonKey": "posts",
+      "titlePaths": [
+        "title"
+      ],
+      "summaryPaths": [
+        "excerpt"
+      ],
+      "urlTemplate": "https://runway.com{href}",
+      "publishedAtPath": "date",
+      "publishedAtUtcOffset": "+00:00",
+      "allowUrlPrefixes": [
+        "https://runway.com/news/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:runway",
+      "category": "AI 公司与平台动态",
+      "pilot": true,
+      "description": "创意 AI 的产品发展、客户使用与团队工程复盘",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://runway.com/news/engineering/building-a-software-factory"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Simon Willison",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://simonwillison.net/atom/everything/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:simon-willison",
+      "category": "AI 公司与平台动态",
+      "description": "AI 产品实测、模型选型和价格信号",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Anthropic Newsroom",
+    "kind": "web_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "url": "https://www.anthropic.com/news",
+      "itemSelector": "div[class$='_summary']:has(time):has(h3)",
+      "linkSelector": "a[href]:has(h3), h3 a[href]",
+      "titleSelector": "h3",
+      "publishedAtSelector": "time",
+      "publishedAtUtcOffset": "+00:00",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:anthropic",
+      "category": "AI 公司与平台动态",
+      "description": "企业套餐、模型供给、合作与正式披露",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.anthropic.com/news/ipo-close"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "ElevenLabs Blog",
+    "kind": "web_list",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "url": "https://elevenlabs.io/blog",
+      "itemSelector": "article:has(h2):has(time)",
+      "linkSelector": "h2 a[href^='/blog/']",
+      "titleSelector": "h2",
+      "publishedAtSelector": "time",
+      "allowUrlPrefixes": [
+        "https://elevenlabs.io/blog/"
+      ],
+      "denyUrlPrefixes": [
+        "https://elevenlabs.io/blog/category/"
+      ],
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:elevenlabs",
+      "category": "AI 公司与平台动态",
+      "description": "语音 AI 产品、企业合作、并购和客户案例",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://elevenlabs.io/blog/kotoba"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Together AI Blog",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://www.together.ai/blog/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:together",
+      "category": "AI 公司与平台动态",
+      "description": "开源模型托管、推理价格和应用案例",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.together.ai/blog/qwen3-tts"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Google The Keyword · AI",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://blog.google/technology/ai/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:blog-google-ai",
+      "category": "AI 公司与平台动态",
+      "description": "Google AI 产品分发、企业功能与商业模式",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Microsoft Corporate Blog",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://blogs.microsoft.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:microsoft",
+      "category": "AI 公司与平台动态",
+      "description": "企业软件、AI 战略和合作公告",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Meta Newsroom",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://about.fb.com/news/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:meta",
+      "category": "AI 公司与平台动态",
+      "description": "社交平台、广告和 AI 产品战略公告",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "IT之家",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.ithome.com/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:ithome",
+      "category": "中文科技与商业报道",
+      "description": "人工智能及消费科技行业线索",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.ithome.com/1/030/279.htm"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "InfoQ 中文",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.infoq.cn/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:infoq-cn",
+      "category": "中文科技与商业报道",
+      "description": "中国企业技术选型、工程团队与 AI 落地",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.infoq.cn/article/3xzCDJBbDREm4EJFJWrH?utm_source=rss&utm_medium=article"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "量子位",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.qbitai.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:qbitai",
+      "category": "中文科技与商业报道",
+      "description": "国内 AI 公司、开发者与产品报道",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.qbitai.com/2026/11/511610.html"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "爱范儿",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.ifanr.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:ifanr",
+      "category": "中文科技与商业报道",
+      "description": "消费科技产品、渠道和公司动向",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.ifanr.com/1690596?utm_source=rss&utm_medium=rss&utm_campaign="
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "极客公园",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.geekpark.net/rss",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:geekpark",
+      "category": "中文科技与商业报道",
+      "description": "消费科技与 AI 公司报道",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "http://www.geekpark.net/news/374282"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "雷峰网",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "titleSelector": "h1",
+        "titleAuthoritative": true
+      },
+      "feedUrl": "https://www.leiphone.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:leiphone",
+      "category": "中文科技与商业报道",
+      "description": "国内 AI、企业服务和产业访谈",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.leiphone.com/category/industrynews/SiETkjl6gqYBSCz4.html"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "钛媒体",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.tmtpost.com/rss.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:tmtpost",
+      "category": "中文科技与商业报道",
+      "description": "企业转型、科技创业和行业案例",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.tmtpost.com/8213168.html"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "少数派",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://sspai.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:sspai",
+      "category": "中文科技与商业报道",
+      "description": "国内开发者工具、创作者和软件订阅观察",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://sspai.com/post/119337"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "The Decoder",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://the-decoder.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:the-decoder",
+      "category": "海外报道与新品线索",
+      "description": "AI 公司、产品与竞争报道",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "MarkTechPost",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.marktechpost.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:marktechpost",
+      "category": "海外报道与新品线索",
+      "description": "模型和工具更新线索",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "MIT News · Artificial Intelligence",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:mit-news",
+      "category": "海外报道与新品线索",
+      "description": "研究应用与产业合作",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "MIT Technology Review · AI",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:mittr-ai",
+      "category": "海外报道与新品线索",
+      "description": "AI 行业采用、商业条件和政策",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "The Verge · AI",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:the-verge-ai",
+      "category": "海外报道与新品线索",
+      "description": "平台 AI 产品与商业变化",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Ars Technica · AI",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://arstechnica.com/ai/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:ars-ai",
+      "category": "海外报道与新品线索",
+      "description": "AI 产品、政策和成本的独立核对",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Big Technology",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.bigtechnology.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:big-technology",
+      "category": "海外报道与新品线索",
+      "description": "科技公司经营、组织决策与采访",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.bigtechnology.com/p/eight-thoughts-on-anthropics-ipo"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Platformer",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.platformer.news/rss/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:platformer",
+      "category": "海外报道与新品线索",
+      "description": "大型平台、AI 产品、内容政策及组织决策",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.platformer.news/anthropic-goes-public/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "WIRED · Business",
+    "kind": "rss",
+    "config": {
+      "detail": {
+        "maxFetches": 6,
+        "upgradeDatePrecision": true
+      },
+      "feedUrl": "https://www.wired.com/feed/category/business/latest/rss",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:wired-business",
+      "category": "海外报道与新品线索",
+      "description": "科技公司、劳动市场与 AI 产品报道",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.wired.com/story/dont-bring-jensen-back/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Sifted",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://sifted.eu/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:sifted",
+      "category": "海外报道与新品线索",
+      "description": "欧洲创业公司、资金及扩张",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://sifted.eu/articles/exclusive-aikido-4bn-valuation/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "GeekWire",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.geekwire.com/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:geekwire",
+      "category": "海外报道与新品线索",
+      "description": "科技公司组织调整与创业运营报道",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://www.geekwire.com/2026/stepsecurity-founded-by-two-microsoft-vets-raises-20m-to-defend-developers-tools-from-hackers/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Tech.eu",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://tech.eu/feed/",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:tech-eu",
+      "category": "海外报道与新品线索",
+      "description": "欧洲产品、企业经营与市场进入报道",
+      "material": "文章正文或摘要",
+      "sampleUrl": "https://tech.eu/2026/11/20/startup-ecosystem-calls-to-withdraw-and-re-table-eu-inc-proposal/"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Tech in Asia",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.techinasia.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:techinasia",
+      "category": "海外报道与新品线索",
+      "description": "东南亚和亚洲创业公司、转型与增长",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.techinasia.com/visual-story/mapping-chinas-biotech-titans"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  },
+  {
+    "name": "Product Hunt",
+    "kind": "rss",
+    "config": {
+      "feedUrl": "https://www.producthunt.com/feed",
+      "_aihot": {
+        "initialBackfillLimit": 10,
+        "initialBackfillMonths": 1
+      }
+    },
+    "meta": {
+      "sourceKey": "commercial-decisions:product-hunt",
+      "category": "海外报道与新品线索",
+      "description": "新品、定价和差异化线索",
+      "material": "标题、摘要或原文链接",
+      "sampleUrl": "https://www.producthunt.com/products/greatai-review"
+    },
+    "intervalMinutes": 360,
+    "enabled": false
+  }
+]
